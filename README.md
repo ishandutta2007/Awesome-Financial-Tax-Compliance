@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Sage Compliance Management (Sage Intacct & Sage X3 Tax/Compliance)](https://sage.com)**  
-
-  Built-in multi-jurisdiction tax compliance, automated VAT/GST/Sales Tax reporting, audit trail logging, and regulatory filing suite across Sage financial platforms.
-
-
-
-- **[Avalara (AvaTax & E-Invoicing)](https://avalara.com)**  
-
-  Global tax compliance automation cloud calculating real-time Sales Tax, VAT, GST, customs duties, exemption certificates, and mandatory global e-invoicing mandates across 190+ countries.
-
-
-
-- **[Sovos](https://sovos.com)**  
-
-  Global continuous transaction controls (CTC), e-invoicing, VAT/Sales Tax determination, and statutory tax information reporting (1099/1042-S) platform for regulated enterprises.
-
-
-
-- **[Vertex](https://vertexinc.com)**  
-
-  Enterprise indirect tax determination, compliance reporting, and e-invoicing suite integrating deeply with SAP, Oracle, NetSuite, and Microsoft Dynamics ERPs.
-
-
-
-- **[TaxJar (by Stripe)](https://taxjar.com)**  
-
-  Cloud sales tax calculation, nexus tracking, economic threshold alerting, and automated state-by-state return filing platform built for e-commerce and SaaS businesses.
-
-
-
-- **[Vanta](https://vanta.com)**  
-
-  Automated trust and compliance management platform continuously monitoring cloud, identity, and financial access controls for SOC 2, ISO 27001, PCI-DSS, HIPAA, and SOX readiness.
-
-
-
-- **[Drata](https://drata.com)**  
-
-  Continuous security and compliance automation platform collecting real-time control evidence across cloud infrastructure, HRIS, and code repositories to keep organizations audit-ready year-round.
-
-
-
-- **[OneTrust](https://onetrust.com)**  
-
-  Enterprise trust intelligence platform uniting privacy & consent governance (GDPR, CCPA, India DPDP Act), third-party risk, AI governance, and regulatory compliance workflows.
-
-
-
-- **[AuditBoard](https://auditboard.com)**  
-
-  Cloud-native audit, risk, and SOX compliance management platform streamlining internal audit workpapers, automated control testing, Segregation of Duties (SoD), and issue remediation.
-
-
-
-- **[Workiva](https://workiva.com)**  
-
-  Connected statutory reporting, SEC/ESEF XBRL filing, global tax provisioning, and ESG disclosure platform linking consolidated ERP numbers directly into regulatory filings.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Sage Compliance Management (Sage Intacct & Sage X3 Tax/Compliance)](https://sage.com)** | Built-in multi-jurisdiction tax compliance, automated VAT/GST/Sales Tax reporting, audit trail logging, and regulatory filing suite across Sage financial platforms. | ~$10,920–$12,000/yr (baseline 1-user Core Financial Management) | No free tier or self-serve free trial (guided live demos & product tours only) | ~$3B+ parent revenue (The Sage Group plc, LSE: SGE; Intacct acquired for $850M) |
+| **[Workiva](https://workiva.com)** | Connected statutory reporting, SEC/ESEF XBRL filing, global tax provisioning, and ESG disclosure platform linking consolidated ERP numbers directly into regulatory filings. | ~$30,000–$50,000/yr (baseline enterprise deployment) | No free tier or self-serve free trial (custom demo only) | ~$1.0B TTM revenue / ~$4B–$6B market cap (NYSE: WK) |
+| **[OneTrust](https://onetrust.com)** | Enterprise trust intelligence platform uniting privacy & consent governance (GDPR, CCPA, India DPDP Act), third-party risk, AI governance, and regulatory compliance workflows. | ~$10,000/yr (baseline modular setup) | No free tier or self-serve free trial (custom demo only) | >$500M ARR / $4.5B valuation |
+| **[Vanta](https://vanta.com)** | Automated trust and compliance management platform continuously monitoring cloud, identity, and financial access controls for SOC 2, ISO 27001, PCI-DSS, HIPAA, and SOX readiness. | ~$7,500–$14,000/yr (Essentials tier, <50 employees) | No free tier or self-serve free trial (demo required) | >$400M ARR / $4.15B valuation |
+| **[Avalara (AvaTax & E-Invoicing)](https://avalara.com)** | Global tax compliance automation cloud calculating real-time Sales Tax, VAT, GST, customs duties, exemption certificates, and mandatory global e-invoicing mandates across 190+ countries. | $69/mo per state (Core Compliance + SST); $79/mo per state (Standard) | 90-day developer/partner free trial (capped at 1,000 transactions/day, ~5 orders & 5 invoices/min) | ~$556M+ ARR / $3.6B–$8.4B valuation (acquired by Vista Equity Partners for $8.4B) |
+| **[AuditBoard](https://auditboard.com)** | Cloud-native audit, risk, and SOX compliance management platform streamlining internal audit workpapers, automated control testing, Segregation of Duties (SoD), and issue remediation. | ~$20,000+/yr (enterprise quote-based; unmetered reviewer seats) | No free tier or self-serve free trial (demo required) | ~$150M–$200M ARR / ~$3.0B valuation (acquired by Hg in 2024) |
+| **[Vertex](https://vertexinc.com)** | Enterprise indirect tax determination, compliance reporting, and e-invoicing suite integrating deeply with SAP, Oracle, NetSuite, and Microsoft Dynamics ERPs. | ~$5,000/yr (entry-level implementation/baseline) | No free tier or self-serve free trial (demo/POC only) | ~$750M–$830M revenue / ~$2.7B–$3.0B market cap (NASDAQ: VERX) |
+| **[Drata](https://drata.com)** | Continuous security and compliance automation platform collecting real-time control evidence across cloud infrastructure, HRIS, and code repositories to keep organizations audit-ready year-round. | ~$7,500–$10,000/yr (Foundation tier, <50 employees) | No free tier or self-serve free trial (demo required) | ~$160M ARR / $2.0B–$2.23B valuation |
+| **[Sovos](https://sovos.com)** | Global continuous transaction controls (CTC), e-invoicing, VAT/Sales Tax determination, and statutory tax information reporting (1099/1042-S) platform for regulated enterprises. | ~$15,000–$25,000/yr (baseline enterprise configuration) | No free tier or self-serve free trial (demo/scoping consultation only) | ~$504M revenue (PE-backed by Hg) |
+| **[TaxJar (by Stripe)](https://taxjar.com)** | Cloud sales tax calculation, nexus tracking, economic threshold alerting, and automated state-by-state return filing platform built for e-commerce and SaaS businesses. | $39/mo (Starter); $99/mo (Professional) | 30-day free trial (no credit card required) | $850M–$900M acquisition price by Stripe (prior $179M VC valuation) |
 
 
 
