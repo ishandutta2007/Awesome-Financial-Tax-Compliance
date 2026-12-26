@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="assets/banner.svg" alt="Awesome Financial & Tax Compliance Banner" />
 </p>
 
@@ -71,43 +71,43 @@ The global **Financial, Tax, and GRC Compliance Automation** market is estimated
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo Community Edition (`odoo/odoo` - Fiscal Localization & Tax Reporting)](https://github.com/odoo/odoo)** [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo` - Fiscal Localization & Tax Reporting)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite providing 100+ country-specific fiscal localizations, automated tax-mapping positions, Peppol/UBL electronic invoicing, and cryptographic accounting audit trails.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted open-source document management system with Tesseract OCR, SHA-256 checksums, and Archive Serial Numbers (ASN)—ideal for organizing tax invoices, TDS/1099 certificates, and VAT returns.
 
-- **[ERPNext (`frappe/erpnext` - Global Tax Engine & India GST Compliance)](https://github.com/frappe/erpnext)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext` - Global Tax Engine & India GST Compliance)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive 100% open-source enterprise ERP featuring rule-based multi-tier tax templates, HSN/SAC tax categorization, withholding tax (TDS/TCS), e-Invoicing (IRN/QR generation), e-Way Bills, and GSTR-1/2B/3B reconciliation reports.
 
-- **[Prowler (`prowler-cloud/prowler`)](https://github.com/prowler-cloud/prowler)** [![GitHub Stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
+- **[Prowler (`prowler-cloud/prowler`)](https://github.com/prowler-cloud/prowler)** [![GitHub_Stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
   Comprehensive open-source continuous compliance scanner automatically collecting point-in-time cryptographic evidence across AWS, Azure, GCP, GitHub, and Okta for SOC 2, PCI-DSS, and ITGC audits.
 
-- **[Lago (`getlago/lago` - Open-Source Metering & Tax-Ready Billing)](https://github.com/getlago/lago)** [![GitHub Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+- **[Lago (`getlago/lago` - Open-Source Metering & Tax-Ready Billing)](https://github.com/getlago/lago)** [![GitHub_Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
   Open-source usage-based billing and metering API with built-in tax rate management, invoice generation, and integrations for automated sales tax/VAT calculation.
 
-- **[Kill Bill (`killbill/killbill` - Open-Source Subscription Billing & Tax)](https://github.com/killbill/killbill)** [![GitHub Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill (`killbill/killbill` - Open-Source Subscription Billing & Tax)](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Enterprise-grade open-source subscription billing and payments platform with extensible tax plugins (including AvaTax and TaxJar connectors) and auditable financial ledgers.
 
-- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub_Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
   Full-featured open-source Governance, Risk, and Compliance (GRC) platform (Vanta/Drata/AuditBoard alternative) managing SOX, SOC 2, ISO 27001, PCI-DSS, and DORA controls, risk registers, and internal audits.
 
-- **[Mustangproject (`ZUGFeRD/mustangproject`)](https://github.com/ZUGFeRD/mustangproject)** [![GitHub Stars](https://img.shields.io/github/stars/ZUGFeRD/mustangproject?style=social&color=white)](https://github.com/ZUGFeRD/mustangproject/stargazers)  
+- **[Mustangproject (`ZUGFeRD/mustangproject`)](https://github.com/ZUGFeRD/mustangproject)** [![GitHub_Stars](https://img.shields.io/github/stars/ZUGFeRD/mustangproject?style=social&color=white)](https://github.com/ZUGFeRD/mustangproject/stargazers)  
   Leading open-source Java library and CLI for generating, parsing, and validating hybrid PDF/A-3 + XML electronic invoices compliant with European **Factur-X / ZUGFeRD** and EN 16931 standards.
 
-- **[Powerpipe (`turbot/powerpipe` - Compliance Benchmarks as Code)](https://github.com/turbot/powerpipe)** [![GitHub Stars](https://img.shields.io/github/stars/turbot/powerpipe?style=social&color=white)](https://github.com/turbot/powerpipe/stargazers)  
+- **[Powerpipe (`turbot/powerpipe` - Compliance Benchmarks as Code)](https://github.com/turbot/powerpipe)** [![GitHub_Stars](https://img.shields.io/github/stars/turbot/powerpipe?style=social&color=white)](https://github.com/turbot/powerpipe/stargazers)  
   Open-source dashboards-as-code and compliance-as-code tool for running automated SOC 2, ISO 27001, and CIS benchmark checks across cloud infrastructure.
 
-- **[Fides (`ethyca/fides` - Open-Source Privacy & Data Governance)](https://github.com/ethyca/fides)** [![GitHub Stars](https://img.shields.io/github/stars/ethyca/fides?style=social&color=white)](https://github.com/ethyca/fides/stargazers)  
+- **[Fides (`ethyca/fides` - Open-Source Privacy & Data Governance)](https://github.com/ethyca/fides)** [![GitHub_Stars](https://img.shields.io/github/stars/ethyca/fides?style=social&color=white)](https://github.com/ethyca/fides/stargazers)  
   Open-source privacy engineering platform automating GDPR, CCPA, and DPDP data mapping, consent management, and Data Subject Requests (DSR).
 
-- **[Invopop GOBL (`invopop/gobl` - Go Business Language)](https://github.com/invopop/gobl)** [![GitHub Stars](https://img.shields.io/github/stars/invopop/gobl?style=social&color=white)](https://github.com/invopop/gobl/stargazers)  
+- **[Invopop GOBL (`invopop/gobl` - Go Business Language)](https://github.com/invopop/gobl)** [![GitHub_Stars](https://img.shields.io/github/stars/invopop/gobl?style=social&color=white)](https://github.com/invopop/gobl/stargazers)  
   Flagship open-source schema, calculation, and digital-signature engine written in Go for international e-invoicing and tax compliance—supporting VAT/GST tax calculations, Peppol BIS, Factur-X, ZUGFeRD, CFDI, and SDI formats.
 
-- **[Arelle (`Arelle/Arelle` - Open-Source XBRL & iXBRL Platform)](https://github.com/Arelle/Arelle)** [![GitHub Stars](https://img.shields.io/github/stars/Arelle/Arelle?style=social&color=white)](https://github.com/Arelle/Arelle/stargazers)  
+- **[Arelle (`Arelle/Arelle` - Open-Source XBRL & iXBRL Platform)](https://github.com/Arelle/Arelle)** [![GitHub_Stars](https://img.shields.io/github/stars/Arelle/Arelle?style=social&color=white)](https://github.com/Arelle/Arelle/stargazers)  
   Industry-standard open-source XBRL and Inline XBRL (iXBRL) validation and rendering engine used for SEC, ESEF, and statutory financial filings.
 
-- **[Phive (`phax/phive` - Peppol & UBL Validation Engine)](https://github.com/phax/phive)** [![GitHub Stars](https://img.shields.io/github/stars/phax/phive?style=social&color=white)](https://github.com/phax/phive/stargazers)  
+- **[Phive (`phax/phive` - Peppol & UBL Validation Engine)](https://github.com/phax/phive)** [![GitHub_Stars](https://img.shields.io/github/stars/phax/phive?style=social&color=white)](https://github.com/phax/phive/stargazers)  
   Industry-standard open-source Java validation engine verifying XML electronic invoices against Peppol BIS Billing 3.0, EN 16931, OASIS UBL, and CII Schematron compliance rules.
 
 ## 📈 Star History
@@ -129,3 +129,12 @@ Thank you for exploring **Awesome Financial & Tax Compliance**! If you found thi
 ## ⚖️ Disclaimer
 
 This repository is for informational purposes only and does not constitute tax, legal, or financial advice. Always verify compliance requirements with qualified professionals.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Financial-Tax-Compliance&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Financial-Tax-Compliance_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Financial-Tax-Compliance_growth.svg">
+  </picture>
+</a>
